@@ -16,6 +16,11 @@ setup(
     package_data={
         'isotp' : ['py.typed']
     },
+    entry_points={
+        'console_scripts': [
+            'isotp-capture=isotp.capture:main',
+        ],
+    },
     version=isotp.__version__,
     extras_require={
         'test': ['mypy', 'coverage', 'python-can'],
